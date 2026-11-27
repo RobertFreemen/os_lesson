@@ -1,0 +1,61 @@
+# Лабораторная работа обра Docker
+
+## 1. Проверить Docker
+
+- Получить версию установленного у вас Docker
+![docker version](img/docver.png.png)
+
+## 2. Подготовка Docker (чтобы начать работать с "чистого листа")
+
+1. Остановить все запущенные контейнеры
+2. Удалить все остановленные контейнеры
+3. Удалить все неиспользуемые образы
+
+- docker ps -a
+
+![docker ps -a](img/docpsa.png.png)
+
+## 3. Получение готового образа Nginx
+
+1. Поиск и получение готового образа на Docker Hub
+2. Создание и запуск контейнера из полученного образа
+3. Проверка состояния приложения из Docker-контейнера
+4. Управление контейнером
+
+- Получить, создать и запустить Nginx
+
+docker run -d --name my-nginx -p 81:80 nginx
+
+- Показать загруженный на ваш компьютер образ
+
+docker images
+
+![docker run -d --name my-nginx -p 81:80 nginx](img/docrund.png.png)
+
+- Получить информацию по загруженному образу:
+
+docker inspect nginx
+
+![docker inspect nginx](img/docinspectnginx.png)
+
+![docker inspect nginx](img/inspectnginx.png)
+
+- Если нужно создать ещё один контейнер из этого образа, то:
+
+docker run -d --name nginx-my -p 82:80 nginx
+
+![docker run -d --name nginx-my -p 82:80 nginx](img/docrundp82.png)
+
+## 4. Проверить работу контейнера
+
+## 5. Управление контейнером
+
+- Показать состояние всех контейнеров
+
+docker ps -a
+
+![docker ps -a](img/docavnytri.png.png)
+
+- Показать подробности о контейнере
+
+docker inspect my-nginx

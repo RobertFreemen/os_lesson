@@ -59,3 +59,37 @@ docker ps -a
 - Показать подробности о контейнере
 
 docker inspect my-nginx
+
+![docker inspect my-nginx](img/docker%20inspect%20my-nginx1.png)
+
+![docker inspect my-nginx](img/inspectmyn2.png)
+
+![docker inspect my-nginx](img/inspectmyn3.png)
+
+![docker inspect my-nginx](img/inspectmyn4.png)
+
+![docker inspect my-nginx](img/inspectmyn5.png)
+
+- Получить лог контейнера
+
+docker logs my-nginx
+
+![docker logs my-nginx](img/doclongmynginx.png.png)
+
+- Приложений внутри Docker-контейнера:
+
+htop
+
+![htop](img/htop.png.png)
+
+cmatrix
+
+![cmatrix](img/matrix.png.png)
+
+hollywood
+
+![hollywood](img/hollywood.png.png)
+
+- Файл index.html
+
+![indexhtml](img/index.png.png)

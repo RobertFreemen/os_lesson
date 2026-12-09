@@ -15,3 +15,5 @@
 - [Практическая работа 7 Metasploitable2 docker](/labworks/Docker/metasploitable2.md)
 
 - [Практическая работа 8 PostgreSQL](/labworks/Docker/postgresql.md)
+
+- [Практическая работа 9 База данных Redis](/labworks/Docker/redis.md)

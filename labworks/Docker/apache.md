@@ -4,13 +4,13 @@
 
 - Удалить все остановленные или не запущенные (Exited, Created) учебные контейнеры
 
-docker container prune
+`docker container prune`
 
 ![docker container prune](/labworks/Docker/img/image2/apachDockerprune.png)
 
 ## 2. Получить образ, создать и запустить контейнер
 
-- docker run -d --name my-apache -p 8081:80 httpd
+`docker run -d --name my-apache -p 8081:80 httpd`
 
 ![docker run -d --name my-apache -p 8081:80 httpd](/labworks/Docker/img/image2/dockerrun8081.png)
 
@@ -18,25 +18,25 @@ docker container prune
 
 ## 3. Редактирование веб-страницы в контейнере
 
-Зайти в контейнер
+- Зайти в контейнер
 
-- docker exec -it my-apache bash
+`docker exec -it my-apache bash`
 
 ![docker exec -it my-apache bash](/labworks/Docker/img/image2/dockerexecit.png)
 
-Установить в контейнере текстовый редактор командной строки Micro:
+- Установить в контейнере текстовый редактор командной строки Micro:
 
-- apt update && apt install -y micro
+`apt update && apt install -y micro`
 
 ![apt update && apt install -y micro](/labworks/Docker/img/image2/aptupdatemicro.png)
 
-Открыть файл index.html для редактирования содержимого
+- Открыть файл index.html для редактирования содержимого
 
-- micro /usr/local/apache2/htdocs/index.html
+`micro /usr/local/apache2/htdocs/index.html`
 
 ![micro /usr/local/apache2/htdocs/index.html](/labworks/Docker/img/image2/microusr.png)
 
-Отредайтируйте и сохраните по Ctrl+S и выйти из режима редактирования по Ctrl+Q или F4
+- Отредайтируйте и сохраните по Ctrl+S и выйти из режима редактирования по Ctrl+Q или F4
 
 ![metacharsetUTF-8](/labworks/Docker/img/image2/redactibveindex.png)
 

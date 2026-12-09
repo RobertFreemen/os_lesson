@@ -2,9 +2,9 @@
 
 ## 1. Подготовка
 
-- Удалить все остановленные или не запущенные (Exited, Created) учебные контейнеры:
+Удалить все остановленные или не запущенные (Exited, Created) учебные контейнеры:
 
-docker container prune
+`docker container prune`
 
 ![docker container prune](/labworks/Docker/img/image/doccontanprun.png)
 
@@ -14,7 +14,7 @@ docker container prune
 
 ## 3. Загрузить образ, создать и запустить контейнер
 
-docker run -d -p 8088:80 --name welcome-to-docker docker/welcome-to-docker
+`docker run -d -p 8088:80 --name welcome-to-docker docker/welcome-to-docker`
 
 ![docker run -d -p 8088:80 --name welcome-to-docker docker/welcome-to-docker](/labworks/Docker/img/image/docrundp8088.png)
 
@@ -22,23 +22,23 @@ docker run -d -p 8088:80 --name welcome-to-docker docker/welcome-to-docker
 
 Повыполнять разные команды:
 
-- Показать ин-фу по ОС
+Показать ин-фу по ОС
 
-uname -a
+`uname -a`
 
 ![uname -a](/labworks/Docker/img/image/unamea.png)
 
-cat /etc/os-release
+`cat /etc/os-release`
 
 ![cat /etc/os-release](/labworks/Docker/img/image/catetcos.png)
 
-- Диспетчер ресурсов
+Диспетчер ресурсов
 
-top
+`top`
 
 ![Диспетчер ресурсов](/labworks/Docker/img/image/top.png)
 
-tree
+`tree`
 
 ![tree](/labworks/Docker/img/image/tree.png)
 
@@ -56,17 +56,17 @@ tree
 
 - Обновить источники приложений
 
-apk update && apk upgrade
+`apk update && apk upgrade`
 
 ![apk update && apk upgrade](/labworks/Docker/img/image/apkupdat.png)
 
 - Установить приложение
 
-apk add fastfetch
+`apk add fastfetch`
 
 - Запустить приложение
 
-fastfetch
+`fastfetch`
 
 ![fastfetch](/labworks/Docker/img/image/fastfethc.png)
 

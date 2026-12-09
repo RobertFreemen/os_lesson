@@ -12,7 +12,7 @@
 2. Удалить все остановленные контейнеры
 3. Удалить все неиспользуемые образы
 
-- docker ps -a
+`docker ps -a`
 
 ![docker ps -a](img/docpsa.png.png)
 
@@ -25,17 +25,17 @@
 
 - Получить, создать и запустить Nginx
 
-docker run -d --name my-nginx -p 81:80 nginx
+`docker run -d --name my-nginx -p 81:80 nginx`
 
 - Показать загруженный на ваш компьютер образ
 
-docker images
+`docker images`
 
 ![docker run -d --name my-nginx -p 81:80 nginx](img/docrund.png.png)
 
 - Получить информацию по загруженному образу:
 
-docker inspect nginx
+`docker inspect nginx`
 
 ![docker inspect nginx](img/docinspectnginx.png)
 
@@ -43,7 +43,7 @@ docker inspect nginx
 
 - Если нужно создать ещё один контейнер из этого образа, то:
 
-docker run -d --name nginx-my -p 82:80 nginx
+`docker run -d --name nginx-my -p 82:80 nginx`
 
 ![docker run -d --name nginx-my -p 82:80 nginx](img/docrundp82.png)
 
@@ -51,7 +51,7 @@ docker run -d --name nginx-my -p 82:80 nginx
 
 - Показать наличие загруженного файла образа
 
-docker images
+`docker images`
 
 ![docker images](img/docps-aa.png)
 
@@ -59,13 +59,13 @@ docker images
 
 - Показать состояние всех контейнеров
 
-docker ps -a
+`docker ps -a`
 
 ![docker ps -a](img/docavnytri.png.png)
 
 - Показать подробности о контейнере
 
-docker inspect my-nginx
+`docker inspect my-nginx`
 
 ![docker inspect my-nginx](img/docker%20inspect%20my-nginx1.png)
 
@@ -79,21 +79,21 @@ docker inspect my-nginx
 
 - Получить лог контейнера
 
-docker logs my-nginx
+`docker logs my-nginx`
 
 ![docker logs my-nginx](img/doclongmynginx.png.png)
 
 - Приложений внутри Docker-контейнера:
 
-htop
+`htop`
 
 ![htop](img/htop.png.png)
 
-cmatrix
+`cmatrix`
 
 ![cmatrix](img/matrix.png.png)
 
-hollywood
+`hollywood`
 
 ![hollywood](img/hollywood.png.png)
 

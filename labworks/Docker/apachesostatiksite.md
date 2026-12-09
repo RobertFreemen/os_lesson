@@ -2,15 +2,15 @@
 
 ## 1. Подготовка
 
-Удалить все остановленные или не запущенные (Exited, Created) учебные контейнеры:
+- Удалить все остановленные или не запущенные (Exited, Created) учебные контейнеры:
 
-- docker container prune
+`docker container prune`
 
 ## 2. Создание каталога проекта
 
-Создайте папку с HTML-файлом:
+- Создайте папку с HTML-файлом:
 
-- cd ~ && mkdir my-site && cd my-site && touch index.html
+`cd ~ && mkdir my-site && cd my-site && touch index.html`
 
 ![cd ~ && mkdir my-site && cd my-site && touch index.html](/labworks/Docker/img/image6/cdmkdirmsite.png)
 
@@ -34,11 +34,13 @@
 
 Git-Bash/Linux/WSL 2.0/Mac
 
-- docker run -d \
+```bash
+docker run -d \
   --name my-apache-site \
   -p 8081:80 \
   -v $(pwd):/usr/local/apache2/htdocs \
   httpd:alpine
+```
 
 Откройте: http://localhost:8081
 

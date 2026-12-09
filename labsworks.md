@@ -19,3 +19,5 @@
 - [Практическая работа 9 База данных Redis](/labworks/Docker/redis.md)
 
 - [Практическая работа 10 Ubuntu для тестирования команд](/labworks/Docker/ubuntufortests.md)
+
+- [Практическая работа 11 Python для запуска скриптов](/labworks/Docker/11Pythonscripts.md)

@@ -17,3 +17,5 @@
 - [Практическая работа 8 PostgreSQL](/labworks/Docker/postgresql.md)
 
 - [Практическая работа 9 База данных Redis](/labworks/Docker/redis.md)
+
+- [Практическая работа 10 Ubuntu для тестирования команд](/labworks/Docker/ubuntufortests.md)

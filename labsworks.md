@@ -9,3 +9,5 @@
 - [Практическая работа 4 Adminer (альтернатива phpMyAdmin)](/labworks/Docker/adminer.md)
 
 - [Практическая работа 5 Alt Linux в Docker](/labworks/Docker/altlunuxindocker.md)
+
+- [Практическая работа 6 Apache со статический сайтом вне контейнера (сайт на хосте)](/labworks/Docker/apachesostatiksite.md)

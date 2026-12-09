@@ -1,0 +1,51 @@
+# Apache со статический сайтом вне контейнера (сайт на хосте)
+
+## 1. Подготовка
+
+Удалить все остановленные или не запущенные (Exited, Created) учебные контейнеры:
+
+- docker container prune
+
+## 2. Создание каталога проекта
+
+Создайте папку с HTML-файлом:
+
+- cd ~ && mkdir my-site && cd my-site && touch index.html
+
+![cd ~ && mkdir my-site && cd my-site && touch index.html](/labworks/Docker/img/image6/cdmkdirmsite.png)
+
+Выполните эту команду для вставки в index.html короткого кода:
+
+`echo '<h1>Hello Docker!</h1>' > index.html`
+
+## 3. Запустите Apache с монтированием папки (для Windows)
+
+Настройки Docker Desktop в Windows
+
+- Откройте Docker Desktop → Settings → Resources → File Sharing;
+- Убедитесь, что диск C:\ есть в списке. Если нет – добавьте его;
+- Перезапустить компьютер.
+
+![docker Desktop](/labworks/Docker/img/image6/dockerdesktopfilesharing.png)
+
+## 4. Запустите Apache с монтированием папки
+
+Находясь в папке проекта my-site, выполните загрузку образа, создание контейнера с сервером и его запуск:
+
+Git-Bash/Linux/WSL 2.0/Mac
+
+- docker run -d \
+  --name my-apache-site \
+  -p 8081:80 \
+  -v $(pwd):/usr/local/apache2/htdocs \
+  httpd:alpine
+
+Откройте: http://localhost:8081
+
+![localhost](/labworks/Docker/img/image6/dockerrund8081pwd.png)
+
+Для изменения содержимого index.html выполните его редайтирование в VS Code из папки my-site на вашем компьютере (не внутри контейнера!). С помощью нейросети создайте красивую страницу статического сайта.
+
+![index1](/labworks/Docker/img/image6/redactivehtml1.png)
+
+![index2](/labworks/Docker/img/image6/redactivehtml2.png)

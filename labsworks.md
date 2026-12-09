@@ -13,3 +13,5 @@
 - [Практическая работа 6 Статический сайт на Apache](/labworks/Docker/apachesostatiksite.md)
 
 - [Практическая работа 7 Metasploitable2 docker](/labworks/Docker/metasploitable2.md)
+
+- [Практическая работа 8 PostgreSQL](/labworks/Docker/postgresql.md)

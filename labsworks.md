@@ -1,13 +1,15 @@
 ## Лабораторные работы
 
-- [Практическая работа 1 на примере готового образа Nginx в Docker](labworks/Docker/README.md)
+- [Практическая работа 1 Веб-сервер Nginx](labworks/Docker/README.md)
 
 - [Практическая работа 2 Welcome to Docker](/labworks/Docker/WelcDocker.md)
 
-- [Практическая работа 3 Apache со статический сайтом внутри контейнера](/labworks/Docker/apache.md)
+- [Практическая работа 3 Apache](/labworks/Docker/apache.md)
 
 - [Практическая работа 4 Adminer (альтернатива phpMyAdmin)](/labworks/Docker/adminer.md)
 
 - [Практическая работа 5 Alt Linux в Docker](/labworks/Docker/altlunuxindocker.md)
 
-- [Практическая работа 6 Apache со статический сайтом вне контейнера (сайт на хосте)](/labworks/Docker/apachesostatiksite.md)
+- [Практическая работа 6 Статический сайт на Apache](/labworks/Docker/apachesostatiksite.md)
+
+- [Практическая работа 7 Metasploitable2 docker](/labworks/Docker/metasploitable2.md)

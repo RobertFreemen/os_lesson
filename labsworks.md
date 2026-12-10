@@ -29,3 +29,5 @@
 - [Практическая работа 14 MongoDB (NoSQL)](/labworks/Docker/14monogoDB.md)
 
 - [Практическая работа 15 Portainer](/labworks/Docker/15Portainer.md)
+
+- [Практическая работа 16 HTTP-сервер для раздачи файлов](/labworks/Docker/16HTTPserver.md)

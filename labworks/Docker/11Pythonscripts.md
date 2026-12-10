@@ -31,3 +31,7 @@
 `docker run --rm -v "$(pwd)":/app python:alpine python /app/script.py`
 
 ![dockerrun](/labworks/Docker/img/image11/11docrunrmv.png)
+
+- выйти из контейнера по 
+
+`exit`

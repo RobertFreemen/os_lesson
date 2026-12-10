@@ -21,3 +21,5 @@
 - [Практическая работа 10 Ubuntu для тестирования команд](/labworks/Docker/ubuntufortests.md)
 
 - [Практическая работа 11 Python для запуска скриптов](/labworks/Docker/11Pythonscripts.md)
+
+- [Практическая работа 12 Node.js для JavaScript](/labworks/Docker/12nodejsforjava.md)

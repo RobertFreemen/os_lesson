@@ -35,3 +35,5 @@
 - [Практическая работа 17 cAdvisor (мониторинг контейнеров)](/labworks/Docker/17cAdvisor.md)
 
 - [Практическая работа 18 Тест скорости интернета Speedtest](/labworks/Docker/18Speedtest.md)
+
+- [Практическая работа 19 Файловый обменник](/labworks/Docker/19Fileobmenik.md)

@@ -33,3 +33,5 @@
 - [Практическая работа 16 HTTP-сервер для раздачи файлов](/labworks/Docker/16HTTPserver.md)
 
 - [Практическая работа 17 cAdvisor (мониторинг контейнеров)](/labworks/Docker/17cAdvisor.md)
+
+- [Практическая работа 18 Тест скорости интернета Speedtest](/labworks/Docker/18Speedtest.md)

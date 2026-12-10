@@ -24,4 +24,4 @@
 
 - [Практическая работа 12 Node.js для JavaScript](/labworks/Docker/12nodejsforjava.md)
 
-- [Практическая работа 13 MySQL база данных](/labworks/Docker/13MySQL)
+- [Практическая работа 13 MySQL база данных](/labworks/Docker/13MySQL.md)

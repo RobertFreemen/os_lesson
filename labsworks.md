@@ -39,3 +39,5 @@
 - [Практическая работа 19 Файловый обменник](/labworks/Docker/19Fileobmenik.md)
 
 - [Практическая работа 20 Jira](/labworks/Docker/20jira.md)
+
+- [Практическая работа 21 Ollama и Open WebUI+Ollama](/labworks/Docker/21Ollama.md)

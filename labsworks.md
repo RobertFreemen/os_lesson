@@ -41,3 +41,5 @@
 - [Практическая работа 20 Jira](/labworks/Docker/20jira.md)
 
 - [Практическая работа 21 Ollama и Open WebUI+Ollama](/labworks/Docker/21Ollama.md)
+
+- [Практическая работа 22 LibreDB Studio](/labworks/Docker/22LibreDBStudio.md)

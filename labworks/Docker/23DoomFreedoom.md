@@ -12,6 +12,6 @@
 
 Логин: kasm_user Пароль: password
 
-https://localhost:4902
+https://localhost:6901
 
 ![dockerrunrmit](/labworks/Docker/img/image23/2026-12-14_16-51-43.png)

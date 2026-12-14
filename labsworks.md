@@ -44,4 +44,4 @@
 
 - [Практическая работа 22 LibreDB Studio](/labworks/Docker/22LibreDBStudio.md)
 
-- [Практическая работа 23 Doom/Freedoom]
+- [Практическая работа 23 Doom/Freedoom](/labworks/Docker/23DoomFreedoom.md)

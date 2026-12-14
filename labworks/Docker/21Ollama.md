@@ -15,3 +15,15 @@
 `docker run -d -v ollama_data:/root/.ollama -p 11434:11434 --name ollama ollama/ollama`
 
 ![dockerrund](/labworks/Docker/img/image21/21.png)
+
+- Запустите эту нейросеть и задайте ей вопрос: "Что ты можешь?"
+
+`docker exec -it ollama ollama run phi4`
+
+![dockerexec](/labworks/Docker/img/image21/21Whatcan.png)
+
+- выйти из командного режима нейросети:
+
+`/exit`
+
+![exit](/labworks/Docker/img/image21/21exit.png)

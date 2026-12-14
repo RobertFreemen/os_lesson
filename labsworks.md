@@ -43,3 +43,5 @@
 - [Практическая работа 21 Ollama и Open WebUI+Ollama](/labworks/Docker/21Ollama.md)
 
 - [Практическая работа 22 LibreDB Studio](/labworks/Docker/22LibreDBStudio.md)
+
+- [Практическая работа 23 Doom/Freedoom]

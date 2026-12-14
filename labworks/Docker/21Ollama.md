@@ -13,3 +13,5 @@
 - Получить ollama:
 
 `docker run -d -v ollama_data:/root/.ollama -p 11434:11434 --name ollama ollama/ollama`
+
+![dockerrund](/labworks/Docker/img/image21/21.png)

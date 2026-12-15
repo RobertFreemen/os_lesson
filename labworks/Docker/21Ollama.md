@@ -91,3 +91,45 @@ EOF
 
 `/bye`
 
+## Вариант 2. Ollama + Open WebUI
+
+- Перед выполнением 2 варианта рекомендуется выполнить подготовку Docker, чтобы начать с "чистого листа"
+
+`docker run -d -p 3000:8081 -v ollama:/root/.ollama -v open-webui:/app/backend/data --name open-webui --restart always ghcr.io/open-webui/open-webui:ollama`
+
+![dockerrund](/labworks/Docker/img/image21/21%202%20dockerrund.png)
+
+- Открыть чат в браузере
+
+или через другой порт:
+
+```bash
+docker run -d -p 8081:8080 \
+  -v ollama:/root/.ollama \
+  -v open-webui:/app/backend/data \
+  --name open-webui \
+  --restart always \
+  ghcr.io/open-webui/open-webui:ollama
+```
+
+![docerrundp8081](/labworks/Docker/img/image21/21%202%20docrundp8081.png)
+
+- Загрузить модель, например llama3.2:1b
+
+`docker exec -it open-webui ollama pull llama3.2:1b`
+
+![dockerexecllama](/labworks/Docker/img/image21/21%202%20docexecllama32.png)
+
+- показать установленные модели:
+
+`docker exec -it open-webui ollama list`
+
+![dockerexeclist](/labworks/Docker/img/image21/21%202%20list.png)
+
+- Открыть чат в браузере
+
+Укажите e-mail и придумайте пароль для локального личного кабинета Open WebUI
+
+- Задайте ей вопрос: "Что ты можешь?"
+
+![site](/labworks/Docker/img/image21/21%202%20site.png)

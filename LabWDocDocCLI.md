@@ -8,4 +8,6 @@
 
 - [Привет, Docker! 🐳](/labworks/DocDocCLI/1HelloDocker.md)
 
-- [Статический сайт на веб-сервере Nginx]
+- [Статический сайт на веб-сервере Nginx](/labworks/DocDocCLI/2webserverNginx.md)
+
+- [Простое приложение на Python](/labworks/DocDocCLI/3justPython.md)

@@ -12,4 +12,6 @@
 
 - [Практическая работа 3 Простое приложение на Python](/labworks/DocDocCLI/3justPython.md)
 
-- [Практическая работа 4](/labworks/DocDocCLI/4FlaskPython.md)
+- [Практическая работа 4 Flask+Python (мини-проект)](/labworks/DocDocCLI/4FlaskPython.md)
+
+- [Практическая работа 5 Приложение на C# (.NET) с публикацией](/labworks/DocDocCLI/5CNET.md)
